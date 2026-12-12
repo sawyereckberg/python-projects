@@ -41,4 +41,3 @@ print(instance1.make_move())
 
 
 
-
